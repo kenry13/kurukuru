@@ -35,4 +35,21 @@ A fun Flutter project made while learning — tap the button, watch the magic ha
 
 ---
 
-## 📁 Project Structure
+## 🚀 Getting Started
+
+### Prerequisites
+- Flutter SDK installed
+- Android Studio / VS Code
+
+### Run the app
+
+```bash
+git clone https://github.com/kenry13/kurukuruproject.git
+cd kurukuruproject
+flutter pub get
+flutter run
+```
+
+---
+
+<p align="center">✨ <i>Made with curiosity & Flutter — still learning, still building!</i></p>
